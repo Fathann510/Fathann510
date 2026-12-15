@@ -4,7 +4,7 @@
 
 <div data-importer="stats" align="center">
 
-![GitHub Stats](https://ghstats.dev/api/card?username=Fathann510&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fathann510&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
 
 [![](https://ghstats.dev/api/langs?username=Fathann510&theme=tokyonight&layout=grid)](https://github.com/rowkavdev/GitHub-profile-stats)
